@@ -1,3 +1,6 @@
+ver.3.0.2
+Added introduction of tax_name function in taxize package to the vignette and suggests, which is useful when using Apoderoides.
+
 ver.3.0.1
 Changed C-style cast to static_cast to silence warnings in some compilers.
 

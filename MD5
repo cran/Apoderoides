@@ -1,15 +1,15 @@
-52b4aefb3dd03aeb99dd80b981f60a2a *DESCRIPTION
+21045ba7c6def962f7a39a6a3301b081 *DESCRIPTION
 e7a867ec368f4c75acdb1ea098fe99dc *LICENSE
 28e68c32e7189a3334a80c3013f5cfda *NAMESPACE
-8e2a57f386ef1cc2edd1cae8e8c59fe8 *NEWS
+00214b693bbe89bb44a0ac5d3ea1d952 *NEWS
 890cc6859dffbebbc5d7dd6c73de02ba *R/Apoderoides.R
 fb0a569c12f9491493afd69f88cb4b5a *R/RcppExports.R
-ec92ae88896240a1e02e31bd7ecdb1a5 *build/vignette.rds
+d29ed5f35558b665ce0025f1baaae57a *build/vignette.rds
 d94d41974a0aaabf07f4d2fa53adc5d2 *data/testRankList.RData
 cca806034c8d049a155a6592bf846c82 *data/testTree.RData
-82172611821373704a9852a5e419e9c7 *inst/doc/vignette.R
-75027c58960e82fd6c271c77460a3a94 *inst/doc/vignette.Rmd
-93280c53457cc9b8b9a5c13e205860eb *inst/doc/vignette.html
+6eaa48e540cee687ac439fc66e27a64a *inst/doc/vignette.R
+dcade4220e5fd2400f8ff779379cc060 *inst/doc/vignette.Rmd
+141f9bcbdf6a55428df98f00ad02eee3 *inst/doc/vignette.html
 207fcddcabc41d344f649e44e79a1b4b *man/Apoderoides-internal.Rd
 96d6a6d7fd0dab11502b9f6f01adba30 *man/autoDeletion.Rd
 e0c3e37b40a8e97da7a1ef2bec98ae23 *man/calc.Score.Rd
@@ -23,4 +23,4 @@ e2d347f9ad519d45dd6bcf3703472671 *src/Makevars
 e2d347f9ad519d45dd6bcf3703472671 *src/Makevars.win
 b2d40a1577cb2538f0f853b199149e1d *src/RcppExports.cpp
 d3530f211e26e04610e1891eb8f61a12 *src/source.cpp
-75027c58960e82fd6c271c77460a3a94 *vignettes/vignette.Rmd
+dcade4220e5fd2400f8ff779379cc060 *vignettes/vignette.Rmd

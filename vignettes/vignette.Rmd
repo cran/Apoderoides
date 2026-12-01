@@ -107,6 +107,15 @@ calc.Score(testTree,testRankList)
 ```
 The output can be interpreted just like the score for genus. The only difference is the score is based on monophyly of genus or family.
 
+Practically, the list of higher ranks can be obtained using tax_name function in [taxize package](https://CRAN.R-project.org/package=taxize). This function can retrieve rank names from online database (ITIS or NCBI). The function `get.upperRank()` returns the genus name of given scientific names assuming that they are connected by underbars. This is useful to search upper ranks to make a rank list.
+
+```{r}
+library(taxize)
+familyList<-tax_name(get.upperRank(testRankList[[1]][1:7]),get="family",messages=FALSE)
+familyList
+```
+However, the online databases sometimes lack corresponding higher rank or have incorrect rank names. While incorrect rank names can be highlighted by Apoderoides, missing rank names are problematic for Apoderoides since all the tips with no higher ranks are considered to share the same nameless rank ("") in Apoderoides. Therefore, missing names should be manually supplemented by users.
+
 ### 3.3 Auto deletion of erroneous tree tips
 The score tells us which tree tip(s) are most erroneous in the tree. Therefore, repeating score calculation and deleting the top-score tip(s) until all tips have 0 scores can provide a tree without erroneous tips with the small number of deleted tips. The following commands conduct such auto deletion of erroneous taxa for the test tree:
 ```{r, eval=FALSE}
@@ -127,5 +136,3 @@ brew install libomp
 ```
 The function `calc.Score()` also has an argument of `sort`.
 `sort` is a boolean and TRUE by default. When it is FALSE, the resultant score is no longer sorted by the descending order, and it will be remained as the original order of the tree tips.
-
-The function `get.upperRank()` returns the genus name of given scientific names assuming that they are connected by underbars. This may be useful to search upper ranks to make a rank list.

@@ -36,6 +36,11 @@ testRankList[[2]][1:10]
 ## ----eval=FALSE---------------------------------------------------------------
 # calc.Score(testTree,testRankList)
 
+## -----------------------------------------------------------------------------
+library(taxize)
+familyList<-tax_name(get.upperRank(testRankList[[1]][1:7]),get="family",messages=FALSE)
+familyList
+
 ## ----eval=FALSE---------------------------------------------------------------
 # #for genus level
 # autoDeletion(testTree)
